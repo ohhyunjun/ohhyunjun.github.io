@@ -11075,6 +11075,7 @@ header.masthead {
 }
 
 .portfolio .portfolio-item {
+    width: 100%;
     background: var(--card);
     border-radius: var(--radius);
     box-shadow: 0 2px 14px #854FF71A;
