@@ -11098,6 +11098,7 @@ header.masthead {
 }
 
 .portfolio .portfolio-item > .img-fluid {
+    display: block;
     width: 100%;
     height: 180px;
     object-fit: contain;
